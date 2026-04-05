@@ -1,0 +1,22 @@
+{
+  "name": "bpmn-editor",
+  "version": "1.0.0",
+  "description": "Minimal Electron wrapper for bpmn-js — edit and view BPMN diagrams",
+  "main": "main.js",
+  "bin": {
+    "bpmn": "./bin/bpmn.js"
+  },
+  "scripts": {
+    "build": "esbuild renderer.js --bundle --outfile=dist/renderer.js --format=iife --platform=browser",
+    "postinstall": "npm run build",
+    "start": "npm run build && electron ."
+  },
+  "keywords": ["bpmn", "editor", "viewer", "electron", "bpmn-js"],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bpmn-js": "^18.14.0",
+    "electron": "^41.1.1",
+    "esbuild": "^0.28.0"
+  }
+}
