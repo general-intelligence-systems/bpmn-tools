@@ -1,5 +1,7 @@
 # bpmn-tools
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/general-intelligence-systems/bpmn-tools)
+
 Minimal Electron wrapper for [bpmn-js](https://github.com/bpmn-io/bpmn-js). Edit and view BPMN diagrams from the command line.
 
 ## Install
